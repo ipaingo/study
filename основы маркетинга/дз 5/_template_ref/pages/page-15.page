@@ -1,0 +1,94 @@
+pageType: content
+background:
+  type: solid
+  color: "#F1F1F1"
+elements:
+  - elementId: Google Shape;341;p42-shape
+    elementType: shape
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: "#FF922D"
+  - elementId: Google Shape;341;p42-text
+    elementType: text
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">маркетинговые стратегии</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;342;p42-shape
+    elementType: shape
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: $lt1
+  - elementId: Google Shape;342;p42-text
+    elementType: text
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">анализ</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;343;p42
+    elementType: image
+    bounds: [598.1, 311.5, 100.7, 72.3]
+    cropShape:
+      shapeName: rect
+    src: media/image-3.png
+    fit:
+      mode: fill
+  - elementId: Google Shape;344;p42
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    cropShape:
+      shapeName: rect
+    src: media/image-2.png
+    fit:
+      mode: fill
+  - elementId: TextBox 344
+    elementType: text
+    bounds: [21.6, 111.6, 676.8, 13.9]
+    content:
+      text: |-
+        <p>Вывод нейросети — Kimi (Moonshot AI), модель Kimi K3</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text4
+  - elementId: TextBox 345
+    elementType: text
+    bounds: [21.6, 136.8, 676.8, 143.8]
+    content:
+      text: |-
+        <p><span style="font-size: 11px; font-family: Inter;"><strong>Расчёт нейросети</strong></span></p><p><span style="font-size: 10px; font-family: Open Sans;">• CAC = 37 MQL × 3 000 руб. + 150 000 руб. ≈ 261 тыс руб. — совпало с собственным расчётом</span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Первая версия CAC payback: 261 000 / (1 500 000 / 12) ≈ 2,1 мес — ошибка: деление на выручку, а не на валовую прибыль</span></p><p><span style="font-size: 10px; font-family: Open Sans;">• На шаге самопроверки нейросеть сама нашла и исправила ошибку: payback = 261 000 / 93 750 ≈ 2,8 мес — совпало</span></p><p><span style="font-size: 10px; font-family: Open Sans;">• LTV = 4,5 млн руб., LTV/CAC ≈ 17 — совпало</span></p><p><span style="font-size: 11px; font-family: Inter;"><strong>Оценка нейросети</strong></span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Экономика здоровая: payback сильно ниже лимита 12 мес, LTV/CAC выше нормы ≥ 3</span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Вывод: компания недоинвестирует в рост — есть запас на усиление каналов привлечения</span></p>
+      color: "#1A1A1A"
+      wrap: true
+      align:
+        - left
+        - top
+  - elementId: Google Shape;300;p38
+    elementType: text
+    bounds: [28.4, 67.6, 511.6, 39.1]
+    content:
+      text: |-
+        <p style="text-align: left; line-height: 1; margin-top: 0px; margin-right: 0px;">3. CAC payback и LTV/CAC</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text2

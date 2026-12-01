@@ -1,0 +1,214 @@
+pageType: content
+background:
+  type: solid
+  color: "#F1F1F1"
+elements:
+  - elementId: Google Shape;300;p38
+    elementType: text
+    bounds: [28.4, 67.6, 663.1, 39.1]
+    content:
+      text: |-
+        <p style="text-align: left; line-height: 1; margin-top: 0px; margin-left: 0px;">2. Стратегия</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: Google Shape;301;p38-shape
+    elementType: shape
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: "#FF922D"
+  - elementId: Google Shape;301;p38-text
+    elementType: text
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">маркетинговые стратегии</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;302;p38-shape
+    elementType: shape
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: $lt1
+  - elementId: Google Shape;302;p38-text
+    elementType: text
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">анализ</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;304;p38
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    cropShape:
+      shapeName: rect
+    src: media/image-2.png
+    fit:
+      mode: fill
+  - elementId: TextBox 304
+    elementType: text
+    bounds: [21.6, 111.6, 676.8, 13.9]
+    content:
+      text: |-
+        <p>Вывод — сравнение нейросети и собственной стратегии</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text4
+  - elementId: Table 305
+    elementType: table
+    bounds: [21.6, 136.8, 676.8, 178.6]
+    columnWidths:
+      - 0.22340425531914893
+      - 0.2765957446808511
+      - 0.2553191489361702
+      - 0.24468085106382978
+    rowHeights:
+      - 0.1532258064516129
+      - 0.1693548387096774
+      - 0.1693548387096774
+      - 0.1693548387096774
+      - 0.1693548387096774
+      - 0.1693548387096774
+    rows:
+      - - text: |-
+            <p style="text-align: left;">Вопрос</p>
+        - text: |-
+            <p style="text-align: left;">Собственная стратегия</p>
+        - text: |-
+            <p style="text-align: left;">Нейросеть (Kimi K3)</p>
+        - text: |-
+            <p style="text-align: left;">Итог</p>
+      - - text: |-
+            <p style="text-align: left;">Выбор сценария</p>
+        - text: |-
+            <p style="text-align: left;">B: конверсия + ABM</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">B: конверсия + ABM</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">совпало</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">Объёмы воронки</p>
+        - text: |-
+            <p style="text-align: left;">2 667 MQL, 533 SQL, 267 демо</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">те же цифры</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">совпало</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">Контрольные метрики</p>
+        - text: |-
+            <p style="text-align: left;">не заданы</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">доля скоринга, SLA SDR ≤ 1 ч</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">принято от ИИ</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">Широкий Директ</p>
+        - text: |-
+            <p style="text-align: left;">не масштабировать</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">тестировать</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">отклонено: только малый тест (~10%)</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">Бюджет ABM</p>
+        - text: |-
+            <p style="text-align: left;">3,5 млн руб.</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">5–7 млн руб.</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">своя оценка (sanity-check по ARR)</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+    style: $table3
+  - elementId: TextBox 306
+    elementType: text
+    bounds: [21.6, 327.6, 597.6, 24.2]
+    content:
+      text: |-
+        <p>Итог: ИИ подтвердил арифметику и выбор сценария, добавил метрики контроля; предложения вразрез с кейсом отклонены</p>
+      color: "#1A1A1A"
+      fontSize: 10
+      bold: true
+      fontFamily: Open Sans
+      wrap: true
+      align:
+        - left
+        - top

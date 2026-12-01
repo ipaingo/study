@@ -1,0 +1,192 @@
+pageType: content
+background:
+  type: solid
+  color: "#F1F1F1"
+elements:
+  - elementId: Google Shape;361;p44-shape
+    elementType: shape
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: "#FF922D"
+  - elementId: Google Shape;361;p44-text
+    elementType: text
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">маркетинговые стратегии</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;362;p44-shape
+    elementType: shape
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: $lt1
+  - elementId: Google Shape;362;p44-text
+    elementType: text
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">анализ</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;364;p44
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    cropShape:
+      shapeName: rect
+    src: media/image-2.png
+    fit:
+      mode: fill
+  - elementId: TextBox 364
+    elementType: text
+    bounds: [21.6, 111.6, 676.8, 25.2]
+    content:
+      text: |-
+        <p>Вывод — сравнение результатов нейросети и собственных расчётов</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text4
+  - elementId: Table 365
+    elementType: table
+    bounds: [21.6, 136.8, 676.8, 154.1]
+    columnWidths:
+      - 0.18085106382978725
+      - 0.2765957446808511
+      - 0.3191489361702128
+      - 0.22340425531914893
+    rowHeights:
+      - 0.17757009345794392
+      - 0.205607476635514
+      - 0.205607476635514
+      - 0.205607476635514
+      - 0.205607476635514
+    rows:
+      - - text: |-
+            <p style="text-align: left;">Метрика</p>
+        - text: |-
+            <p style="text-align: left;">Собственный расчёт</p>
+        - text: |-
+            <p style="text-align: left;">Нейросеть (Kimi K3)</p>
+        - text: |-
+            <p style="text-align: left;">Итог</p>
+      - - text: |-
+            <p style="text-align: left;">CAC</p>
+        - text: |-
+            <p style="text-align: left;">≈261 тыс руб.</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">≈261 тыс руб.</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">совпало</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">CAC payback</p>
+        - text: |-
+            <p style="text-align: left;">2,8 мес</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">2,1 мес → исправлено на 2,8 мес при самопроверке</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">совпало после верификации</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">LTV / LTV/CAC</p>
+        - text: |-
+            <p style="text-align: left;">4,5 млн руб. / ≈17</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">4,5 млн руб. / ≈17</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">совпало</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">Здоровье экономики</p>
+        - text: |-
+            <p style="text-align: left;">здоровая, запас ×4,3 к лимиту</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">здоровая, недоинвестирование в рост</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">совпало</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+    style: $table3
+  - elementId: TextBox 366
+    elementType: text
+    bounds: [21.6, 313.2, 676.8, 40.4]
+    content:
+      text: |-
+        <p><strong>Итог: Chain-of-Verification сработал — нейросеть сама исправила ошибку payback без учёта маржи. Числа совпали.</strong></p><p>Направление развития: направить запас маржи в каналы созревания спроса (контент, вебинары, ABM) и рост LTV — удержание, расширение аккаунтов, рост ACV.</p>
+      color: "#1A1A1A"
+      fontSize: 10
+      fontFamily: Open Sans
+      wrap: true
+      align:
+        - left
+        - top
+  - elementId: Google Shape;300;p38
+    elementType: text
+    bounds: [28.4, 67.6, 511.6, 39.1]
+    content:
+      text: |-
+        <p style="text-align: left; line-height: 1; margin-top: 0px; margin-right: 0px;">3. CAC payback и LTV/CAC</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text2

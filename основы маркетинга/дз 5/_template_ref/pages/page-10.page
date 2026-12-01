@@ -1,0 +1,86 @@
+pageType: content
+background:
+  type: solid
+  color: "#F1F1F1"
+elements:
+  - elementId: Google Shape;291;p37-shape
+    elementType: shape
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: "#FF922D"
+  - elementId: Google Shape;291;p37-text
+    elementType: text
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">маркетинговые стратегии</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;292;p37-shape
+    elementType: shape
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: $lt1
+  - elementId: Google Shape;292;p37-text
+    elementType: text
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">анализ</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;294;p37
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    cropShape:
+      shapeName: rect
+    src: media/image-2.png
+    fit:
+      mode: fill
+  - elementId: TextBox 294
+    elementType: text
+    bounds: [21.6, 111.6, 676.8, 13.9]
+    content:
+      text: |-
+        <p>Вывод нейросети — итоговая оценка сценариев</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text4
+  - elementId: TextBox 295
+    elementType: text
+    bounds: [21.6, 136.8, 676.8, 145.8]
+    content:
+      text: |-
+        <p><span style="font-size: 11px; font-family: Inter;"><strong>Оценка рисков от нейросети</strong></span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Сценарий А: упирается в физический потолок горячего спроса; CPL растёт по мере расширения семантики; часть оплаченных лидов «созреет» за пределами планового года (лаг 2–3 квартала)</span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Сценарий B: требует дисциплины квалификации и отложенного эффекта — первые сделки по новой схеме через 2–3 квартала; риск срыва годового плана при позднем старте</span></p><p><span style="font-size: 11px; font-family: Inter;"><strong>Итоговая рекомендация нейросети</strong></span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Сценарий B как основной + немедленный старт нуртуринга имеющейся базы MQL, чтобы прогретые лиды попали в Q4-планирование бюджетов клиентов</span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Это совпадает со структурой спроса из кейса: бюджеты клиентов планируются на Q4</span></p>
+      color: "#1A1A1A"
+      wrap: true
+      align:
+        - left
+        - top
+  - elementId: Google Shape;212;p29
+    elementType: text
+    bounds: [29.3, 67.6, 427.5, 31.6]
+    content:
+      text: |-
+        <p style="text-align: left; line-height: 1; margin-top: 0px; margin-right: 0px;">2. Стратегия</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text2

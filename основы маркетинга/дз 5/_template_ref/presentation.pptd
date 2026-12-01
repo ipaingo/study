@@ -1,0 +1,144 @@
+version: v2
+title: Проектная работа  «Стратегия продвижения»
+theme:
+  colors:
+    dk1: "#000000"
+    lt1: "#FFFFFF"
+    dk2: "#595959"
+    lt2: "#EEEEEE"
+    accent1: "#4285F4"
+    accent2: "#212121"
+    accent3: "#78909C"
+    accent4: "#FFAB40"
+    accent5: "#0097A7"
+    accent6: "#EEFF41"
+    hlink: "#0097A7"
+    folHlink: "#0097A7"
+  textStyles:
+    text1:
+      color: $dk1
+      fontSize: 10
+      fontFamily: Arial, Arial
+      bold: true
+      italic: false
+      marginTop: 0
+    text2:
+      color: $dk1
+      fontSize: 30
+      fontFamily: Arial, Arial
+      bold: true
+      italic: false
+      lineHeight: 1
+      letterSpacing: 0
+      marginTop: 0
+    text3:
+      color: "#6E6E6E"
+      fontSize: 7.5
+      fontFamily: Open Sans
+      bold: false
+    text4:
+      color: "#1A1A1A"
+      fontSize: 11.5
+      fontFamily: Inter
+      bold: true
+    text5:
+      color: "#1A1A1A"
+      fontSize: 22
+      fontFamily: Inter
+      bold: true
+    text6:
+      color: "#6E6E6E"
+      fontSize: 9.5
+      fontFamily: Open Sans
+      bold: false
+  tableStyles:
+    table1:
+      cellStyle:
+        fontSize: 10
+        align:
+          - left
+          - middle
+      firstRowStyle:
+        color: $lt1
+        fontFamily: Inter
+        bold: true
+        fill:
+          type: solid
+          color: "#1A1A1A"
+      firstColumnStyle:
+        color: "#1A1A1A"
+        fontFamily: Open Sans
+        bold: false
+      bodyStyles:
+        - fill:
+            type: solid
+            color: $lt1
+        - fill:
+            type: solid
+            color: "#F4F4F4"
+      rowOverColumn: true
+    table2:
+      cellStyle:
+        fontSize: 8.5
+        align:
+          - left
+          - middle
+      firstRowStyle:
+        color: $lt1
+        fontFamily: Inter
+        bold: true
+        fill:
+          type: solid
+          color: "#1A1A1A"
+      firstColumnStyle:
+        color: "#1A1A1A"
+        fontFamily: Open Sans
+        bold: false
+      rowOverColumn: true
+    table3:
+      cellStyle:
+        align:
+          - left
+          - middle
+      firstRowStyle:
+        color: $lt1
+        fontSize: 9
+        fontFamily: Inter
+        bold: true
+        fill:
+          type: solid
+          color: "#1A1A1A"
+      firstColumnStyle:
+        color: "#1A1A1A"
+        fontSize: 8.5
+        fontFamily: Open Sans
+        bold: false
+      bodyStyles:
+        - fill:
+            type: solid
+            color: $lt1
+        - fill:
+            type: solid
+            color: "#F4F4F4"
+      rowOverColumn: true
+size: [720, 405]
+pages:
+  - pages/page-1.page
+  - pages/page-2.page
+  - pages/page-3.page
+  - pages/page-4.page
+  - pages/page-5.page
+  - pages/page-6.page
+  - pages/page-7.page
+  - pages/page-8.page
+  - pages/page-9.page
+  - pages/page-10.page
+  - pages/page-11.page
+  - pages/page-12.page
+  - pages/page-13.page
+  - pages/page-14.page
+  - pages/page-15.page
+  - pages/page-16.page
+  - pages/page-17.page
+  - pages/page-18.page
+  - pages/page-19.page

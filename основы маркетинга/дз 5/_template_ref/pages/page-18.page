@@ -1,0 +1,221 @@
+pageType: content
+background:
+  type: solid
+  color: "#F1F1F1"
+elements:
+  - elementId: Google Shape;371;p45-shape
+    elementType: shape
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: "#FF922D"
+  - elementId: Google Shape;371;p45-text
+    elementType: text
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">маркетинговые стратегии</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;372;p45-shape
+    elementType: shape
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: $lt1
+  - elementId: Google Shape;372;p45-text
+    elementType: text
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">анализ</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;374;p45
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    cropShape:
+      shapeName: rect
+    src: media/image-2.png
+    fit:
+      mode: fill
+  - elementId: Table 374
+    elementType: table
+    bounds: [21.6, 116.6, 676.8, 250.6]
+    columnWidths:
+      - 0.18617021276595744
+      - 0.25
+      - 0.11170212765957446
+      - 0.4521276595744681
+    rowHeights:
+      - 0.10344827586206896
+      - 0.14942528735632185
+      - 0.14942528735632185
+      - 0.14942528735632185
+      - 0.14942528735632185
+      - 0.14942528735632185
+      - 0.14942528735632185
+    rows:
+      - - text: |-
+            <p style="text-align: left;">Этап</p>
+        - text: |-
+            <p style="text-align: left;">Целевой показатель (год)</p>
+        - text: |-
+            <p style="text-align: left;">Конверсия</p>
+        - text: |-
+            <p style="text-align: left;">Каналы и инструменты</p>
+      - - text: |-
+            <p style="text-align: left;">Demand gen — спрос</p>
+        - text: |-
+            <p style="text-align: left;">охват ЦА: склады среднего бизнеса (ритейл, e-com, 3PL)</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">—</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">контент и SEO (Habr, vc.ru), отраслевые конференции, PR, кейсы клиентов</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">Lead gen — лиды</p>
+        - text: |-
+            <p style="text-align: left;">≈8 900 (740/мес)</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">30% → MQL</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">лид-магниты (гайды, ROI-калькулятор), вебинары, Яндекс.Директ на горячий спрос</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">MQL</p>
+        - text: |-
+            <p style="text-align: left;">2 667 (222/мес)</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">20% → SQL</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">вебинары, контентная подписка, лид-скоринг</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">SQL</p>
+        - text: |-
+            <p style="text-align: left;">533 (44/мес)</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">50% → демо</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">квалификация SDR (BANT), нуртуринг к Q4, ABM-аутрич по 30–50 аккаунтам</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">Демо</p>
+        - text: |-
+            <p style="text-align: left;">267 (22/мес)</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">45% → сделка</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">демо под роль (склад / ИТ / финдир), пилоты, ROI-калькулятор</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+      - - text: |-
+            <p style="text-align: left;">Сделка — новый ARR</p>
+        - text: |-
+            <p style="text-align: left;">120 (10/мес) = +180 млн руб.</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">—</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+        - text: |-
+            <p style="text-align: left;">продажи (цикл 3,5 мес), партнёры-интеграторы 1С, референс-визиты</p>
+          color: "#1A1A1A"
+          fontSize: 8.5
+          fontFamily: Open Sans
+          bold: false
+    style: $table3
+  - elementId: TextBox 375
+    elementType: text
+    bounds: [21.6, 380.2, 612, 21.6]
+    content:
+      text: |-
+        <p>Целевые показатели — сценарий B: MQL→SQL 20%, SQL→демо 50%, демо→сделка 45% (сквозная 4,5% вместо текущих 2,7%).</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text3
+  - elementId: Google Shape;300;p38
+    elementType: text
+    bounds: [28.4, 67.6, 511.6, 39.1]
+    content:
+      text: |-
+        <p style="text-align: left; line-height: 1; margin-top: 0px; margin-right: 0px;">4. Воронка</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text2

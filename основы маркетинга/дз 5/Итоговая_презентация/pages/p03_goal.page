@@ -1,0 +1,154 @@
+pageType: content
+background:
+  type: solid
+  color: "$light"
+notes: "Вводные кейса. Две трактовки цели «+30% нового ARR» не согласованы между работами: А — +72 млн ₽ (допущение ДЗ 1: база «новый ARR» = 240 млн ₽/год); Б — +180 млн ₽ (30% от всего ARR 600 млн ₽, ДЗ 2). Базовый медиаплан выполняет трактовку А с запасом и не достигает Б — трактовку нужно согласовать с заказчиком. Цель «+25% SQL» не верифицируется без базы прошлого года: план фиксирует ~644 SQL/год как базу. Характер спроса: отложенный (лаг 2–3 квартала), горячих запросов мало, бюджеты клиентов планируются на Q4."
+elements:
+  - elementId: tag-bg
+    elementType: shape
+    bounds: [21, 21, 110, 24]
+    shapeName: roundRect
+    adjustments: [50000]
+    fill:
+      type: solid
+      color: "$primary"
+  - elementId: tag-text
+    elementType: text
+    bounds: [21, 21, 110, 24]
+    content:
+      style: $tag
+      align: [center, middle]
+      text: вводные
+  - elementId: logo
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    src: media/logo.png
+    fit:
+      mode: fill
+  - elementId: title
+    elementType: text
+    bounds: [29, 56, 662, 34]
+    content:
+      style: $title
+      align: [left, top]
+      text: Цель и исходные данные
+  - elementId: card
+    elementType: shape
+    bounds: [27, 100, 666, 285]
+    shapeName: roundRect
+    adjustments: [5935]
+    fill:
+      type: solid
+      color: "$white"
+  - elementId: kpi1-bg
+    elementType: shape
+    bounds: [45, 114, 152, 64]
+    shapeName: roundRect
+    adjustments: [8000]
+    fill:
+      type: solid
+      color: "$light"
+  - elementId: kpi1-v
+    elementType: text
+    bounds: [57, 122, 128, 24]
+    content:
+      style: $kpi
+      align: [left, top]
+      text: 600 млн ₽
+  - elementId: kpi1-l
+    elementType: text
+    bounds: [57, 148, 128, 24]
+    content:
+      style: $kpiLabel
+      align: [left, top]
+      text: текущий ARR · ~400 клиентов
+  - elementId: kpi2-bg
+    elementType: shape
+    bounds: [207, 114, 152, 64]
+    shapeName: roundRect
+    adjustments: [8000]
+    fill:
+      type: solid
+      color: "$light"
+  - elementId: kpi2-v
+    elementType: text
+    bounds: [219, 122, 128, 24]
+    content:
+      style: $kpi
+      align: [left, top]
+      text: 1,5 млн ₽
+  - elementId: kpi2-l
+    elementType: text
+    bounds: [219, 148, 128, 24]
+    content:
+      style: $kpiLabel
+      align: [left, top]
+      text: средний контракт (ACV)
+  - elementId: kpi3-bg
+    elementType: shape
+    bounds: [369, 114, 152, 64]
+    shapeName: roundRect
+    adjustments: [8000]
+    fill:
+      type: solid
+      color: "$light"
+  - elementId: kpi3-v
+    elementType: text
+    bounds: [381, 122, 128, 24]
+    content:
+      style: $kpi
+      align: [left, top]
+      text: 3,5 мес
+  - elementId: kpi3-l
+    elementType: text
+    bounds: [381, 148, 128, 24]
+    content:
+      style: $kpiLabel
+      align: [left, top]
+      text: цикл сделки, спрос отложенный
+  - elementId: kpi4-bg
+    elementType: shape
+    bounds: [531, 114, 148, 64]
+    shapeName: roundRect
+    adjustments: [8000]
+    fill:
+      type: solid
+      color: "$light"
+  - elementId: kpi4-v
+    elementType: text
+    bounds: [543, 122, 124, 24]
+    content:
+      style: $kpi
+      align: [left, top]
+      text: 78 млн ₽
+  - elementId: kpi4-l
+    elementType: text
+    bounds: [543, 148, 124, 24]
+    content:
+      style: $kpiLabel
+      align: [left, top]
+      text: медиабюджет года · 13% ARR
+  - elementId: goals-h
+    elementType: text
+    bounds: [45, 200, 400, 20]
+    content:
+      style: $h2
+      align: [left, top]
+      text: Цели на 12 месяцев
+  - elementId: goals
+    elementType: text
+    bounds: [45, 226, 634, 140]
+    content:
+      style: $body
+      align: [left, top]
+      text: |
+        <ul><li style="margin-top: 0px;"><strong>+30% нового ARR.</strong> Две трактовки: +72 млн ₽ (база 240 млн ₽/год) или +180 млн ₽ (30% от ARR 600 млн) — требует согласования; дальше проверяем обе.</li>
+        <li style="margin-top: 10px;"><strong>+25% SQL</strong> к базе прошлого года (база не задана — план фиксирует 644 SQL/год как ориентир).</li>
+        <li style="margin-top: 10px;"><strong>Рост конверсии MQL→SQL; CAC payback ≤ 12 мес</strong> — экономика обязана оставаться здоровой при росте.</li></ul>
+  - elementId: pagenum
+    elementType: text
+    bounds: [655, 386, 45, 12]
+    content:
+      style: $small
+      align: [right, middle]
+      text: "3"

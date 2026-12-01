@@ -1,0 +1,210 @@
+pageType: content
+background:
+  type: solid
+  color: "#F1F1F1"
+elements:
+  - elementId: Google Shape;241;p32-shape
+    elementType: shape
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: "#FF922D"
+  - elementId: Google Shape;241;p32-text
+    elementType: text
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">маркетинговые стратегии</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;242;p32-shape
+    elementType: shape
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: $lt1
+  - elementId: Google Shape;242;p32-text
+    elementType: text
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">анализ</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;244;p32
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    cropShape:
+      shapeName: rect
+    src: media/image-2.png
+    fit:
+      mode: fill
+  - elementId: TextBox 244
+    elementType: text
+    bounds: [21.6, 111.6, 676.8, 25.2]
+    content:
+      text: |-
+        <p>Показатели, необходимые для достижения цели (в месяц)</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text4
+  - elementId: Rounded Rectangle 245
+    elementType: shape
+    bounds: [21.6, 140.4, 158.4, 82.8]
+    shapeName: roundRect
+    adjustments:
+      - 6000
+    fill:
+      type: solid
+      color: "#F4F4F4"
+  - elementId: TextBox 246
+    elementType: text
+    bounds: [36, 151.2, 129.6, 39.6]
+    content:
+      text: |-
+        <p>370</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text5
+  - elementId: TextBox 247
+    elementType: text
+    bounds: [36, 188.6, 129.6, 28.8]
+    content:
+      text: |-
+        <p>MQL / мес</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text6
+  - elementId: Rounded Rectangle 248
+    elementType: shape
+    bounds: [194.4, 140.4, 158.4, 82.8]
+    shapeName: roundRect
+    adjustments:
+      - 6000
+    fill:
+      type: solid
+      color: "#F4F4F4"
+  - elementId: TextBox 249
+    elementType: text
+    bounds: [208.8, 151.2, 129.6, 39.6]
+    content:
+      text: |-
+        <p>56</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text5
+  - elementId: TextBox 250
+    elementType: text
+    bounds: [208.8, 188.6, 129.6, 28.8]
+    content:
+      text: |-
+        <p>SQL / мес</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text6
+  - elementId: Rounded Rectangle 251
+    elementType: shape
+    bounds: [367.2, 140.4, 158.4, 82.8]
+    shapeName: roundRect
+    adjustments:
+      - 6000
+    fill:
+      type: solid
+      color: "#F4F4F4"
+  - elementId: TextBox 252
+    elementType: text
+    bounds: [381.6, 151.2, 129.6, 39.6]
+    content:
+      text: |-
+        <p>25</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text5
+  - elementId: TextBox 253
+    elementType: text
+    bounds: [381.6, 188.6, 129.6, 28.8]
+    content:
+      text: |-
+        <p>демо / мес</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text6
+  - elementId: Rounded Rectangle 254
+    elementType: shape
+    bounds: [540, 140.4, 158.4, 82.8]
+    shapeName: roundRect
+    adjustments:
+      - 6000
+    fill:
+      type: solid
+      color: "#F4F4F4"
+  - elementId: TextBox 255
+    elementType: text
+    bounds: [554.4, 151.2, 129.6, 39.6]
+    content:
+      text: |-
+        <p>10</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text5
+  - elementId: TextBox 256
+    elementType: text
+    bounds: [554.4, 188.6, 129.6, 28.8]
+    content:
+      text: |-
+        <p>сделок / мес</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text6
+  - elementId: TextBox 257
+    elementType: text
+    bounds: [21.6, 248.4, 676.8, 97.3]
+    content:
+      text: |-
+        <p><span style="font-size: 11.5px; font-family: Inter;"><strong>Узкое место — переход MQL → SQL (15%)</strong></span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Вебинары дают много MQL, но они «не готовы покупать сейчас» — спрос отложенный, созревает 2–3 квартала</span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Горячих поисковых запросов мало → рост только за счёт объёма упирается в потолок спроса и дорожающий трафик (CPL в Директе 4–17 тыс руб.)</span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Чтобы набрать 4 444 MQL/год платными каналами, бюджет вырастет непропорционально — дешёвый спрос уже выкуплен</span></p><p><span style="font-size: 10.5px; font-family: Open Sans;"><strong>Вывод: сравниваем два сценария — «больше лидов» vs «рост конверсии MQL→SQL + ABM» → раздел 2</strong></span></p>
+      color: "#1A1A1A"
+      wrap: true
+      align:
+        - left
+        - top
+  - elementId: Google Shape;212;p29
+    elementType: text
+    bounds: [29.3, 67.6, 427.5, 31.6]
+    content:
+      text: |-
+        <p style="text-align: left; line-height: 1; margin-top: 0px; margin-right: 0px;">1. Модель роста</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text2

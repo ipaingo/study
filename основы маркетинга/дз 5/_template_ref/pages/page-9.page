@@ -1,0 +1,86 @@
+pageType: content
+background:
+  type: solid
+  color: "#F1F1F1"
+elements:
+  - elementId: Google Shape;281;p36-shape
+    elementType: shape
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: "#FF922D"
+  - elementId: Google Shape;281;p36-text
+    elementType: text
+    bounds: [21.3, 21.3, 169.5, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">маркетинговые стратегии</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;282;p36-shape
+    elementType: shape
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    shapeName: roundRect
+    adjustments:
+      - 50000
+    fill:
+      type: solid
+      color: $lt1
+  - elementId: Google Shape;282;p36-text
+    elementType: text
+    bounds: [190.8, 21.3, 90.7, 24.2]
+    content:
+      text: |-
+        <p style="text-align: center; margin-top: 0px; margin-left: 0px;">анализ</p>
+      wrap: true
+      align:
+        - center
+        - middle
+      style: $text1
+  - elementId: Google Shape;284;p36
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    cropShape:
+      shapeName: rect
+    src: media/image-2.png
+    fit:
+      mode: fill
+  - elementId: TextBox 284
+    elementType: text
+    bounds: [21.6, 111.6, 676.8, 13.9]
+    content:
+      text: |-
+        <p>Вывод нейросети (продолжение) — что принято, что отклонено</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text4
+  - elementId: TextBox 285
+    elementType: text
+    bounds: [21.6, 136.8, 676.8, 160.1]
+    content:
+      text: |-
+        <p><span style="font-size: 11px; font-family: Inter;"><strong>Принято в стратегию</strong></span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Выбор сценария B — рекомендация совпала с собственным выводом</span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Контрольные метрики: доля скоринга MQL и SLA реакции SDR ≤ 1 часа — добавлены в план</span></p><p><span style="font-size: 11px; font-family: Inter;"><strong>Расхождение 1: масштабирование Директа на широкую семантику — отклонено</strong></span></p><p><span style="font-size: 10px; font-family: Open Sans;">• По кейсу горячего спроса мало; широкая семантика даст CPL холодных каналов при конверсии ниже контентных. Оставлено как малый тест в рамках доли Директа ~10% бюджета</span></p><p><span style="font-size: 11px; font-family: Inter;"><strong>Расхождение 2: бюджет ABM — скорректирован</strong></span></p><p><span style="font-size: 10px; font-family: Open Sans;">• Нейросеть оценила программу в 5–7 млн руб.; в расчёт взято 3,5 млн руб.: программа ограничена 30–50 аккаунтами, часть работы выполняют действующие сейлзы</span></p>
+      color: "#1A1A1A"
+      wrap: true
+      align:
+        - left
+        - top
+  - elementId: Google Shape;212;p29
+    elementType: text
+    bounds: [29.3, 67.6, 427.5, 31.6]
+    content:
+      text: |-
+        <p style="text-align: left; line-height: 1; margin-top: 0px; margin-right: 0px;">2. Стратегия</p>
+      wrap: true
+      align:
+        - left
+        - top
+      style: $text2

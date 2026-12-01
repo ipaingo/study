@@ -1,0 +1,83 @@
+pageType: content
+background:
+  type: solid
+  color: "$light"
+notes: "Верификация ответа ИИ-консультанта (план Б): каждый числовой порог и ссылка на источник пересчитаны независимо по файлам 01–03 и медиаплану ДЗ 3. Типовые ошибки ИИ (сократить конференции по CPL 125 тыс ₽; наращивать «дешёвые» вебинары; выводы по среднему чеку с выбросами) в ответе не допущены — отклонена собственная числовая ошибка ответа (триггер ARR H1). Блок пересчёта выполнен без ИИ — ручным/скриптовым воспроизведением цифр. Причина: критерий верификации требует независимого воспроизведения; проверка ИИ-ответа другим ИИ без собственного пересчёта создавала бы циклическое подтверждение — именно ошибка с переносом базы 119 млн на H1 была обнаружена только пересчётом, а не чтением."
+elements:
+  - elementId: tag-bg
+    elementType: shape
+    bounds: [21, 21, 170, 24]
+    shapeName: roundRect
+    adjustments: [50000]
+    fill:
+      type: solid
+      color: "$primary"
+  - elementId: tag-text
+    elementType: text
+    bounds: [21, 21, 170, 24]
+    content:
+      style: $tag
+      align: [center, middle]
+      text: дз 5 · верификация
+  - elementId: logo
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    src: media/logo.png
+    fit:
+      mode: fill
+  - elementId: title
+    elementType: text
+    bounds: [29, 56, 662, 34]
+    content:
+      style: $title
+      align: [left, top]
+      text: "Верификация выводов ИИ: 8 подтверждено · 2 скорректированы · 1 отклонён"
+  - elementId: card
+    elementType: shape
+    bounds: [27, 100, 666, 285]
+    shapeName: roundRect
+    adjustments: [5935]
+    fill:
+      type: solid
+      color: "$white"
+  - elementId: verify-table
+    elementType: table
+    bounds: [45, 112, 630, 210]
+    columnWidths: [0.30, 0.46, 0.24]
+    rowHeights: [0.12, 0.2933, 0.2933, 0.2934]
+    style: $t1
+    rows:
+      - - text: Вывод ИИ
+        - text: Сопоставление с цифрами кейса
+        - text: Вердикт
+      - - text: "Триггер: «ARR H1 ~119 млн ₽, страх < 95 млн ₽»"
+        - text: "119,1 млн ₽ — мост на весь год; в H1 закрывается только 24,0 + 9,3 = 33,3 млн ₽ (цикл 3,5 мес) — триггер срабатывал бы всегда"
+        - text: "Отклонён → заменён на 33,3 / 26,6 млн ₽"
+          color: $dark
+          bold: true
+      - - text: "Возврат к плану: «SQL Q2+Q3 ≥ 500 (−20%)»"
+        - text: "Две когорты ≈ 501,4; −20% = 401, а не 500; когорты Q3 в плане не существует — допущение помечено"
+        - text: Скорректировано → 401
+          color: $dark
+      - - text: "«Выход 11 вебинарных сделок подтверждён»"
+        - text: "11 — потенциальные сделки; ожидание закрытий при p = 20% ≈ 2,2 — критерий недостижим по построению"
+        - text: "Скорректировано → ≥ 2 закрытия"
+          color: $dark
+  - elementId: verify-note
+    elementType: text
+    bounds: [45, 332, 630, 40]
+    content:
+      fontFamily: Open Sans
+      fontSize: 8.5
+      color: $dark
+      lineHeight: 1.3
+      align: [left, top]
+      text: |
+        <p>Типовые ошибки ИИ в ответе <strong>не допущены</strong> (проверено): конференции не сокращены по CPL 125 тыс ₽, «дешёвые» вебинары не наращиваются, средний чек с выбросами не используется. <span style="color: $gray;">Пересчёт выполнен без ИИ — иначе проверка циклична.</span></p>
+  - elementId: pagenum
+    elementType: text
+    bounds: [655, 386, 45, 12]
+    content:
+      style: $small
+      align: [right, middle]
+      text: "15"

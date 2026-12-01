@@ -1,0 +1,119 @@
+pageType: content
+background:
+  type: solid
+  color: "$light"
+notes: "Когортный метод с учётом цикла 3,5 мес: закрытия распределены 60/40 (выход пайплайна Q1: 9,3 млн в Q2 + 6,2 млн в Q3) и 70/30 (когорта Q2: 55,7 млн в Q3 + 23,9 млн в Q4). Смета пайплайна Q1: 45 потенциальных сделок × p = 20% × ACV крупных 2,5 млн ₽ → 9,0 сделок, 15,5 млн ₽. Когорта Q2: бюджет Q2 / базовая стоимость SQL с коэффициентами рычагов Г1 ×1,4 и Г4 ×0,6 → ~251 SQL → ~50 сделок → 79,6 млн ₽; ABM в базе = 0 (Г5 — только upside). Допущения, на которых держится запас ~47 млн к цели А: p = 20%, ACV крупных 2,5 млн ₽, коэффициент конференции 0,6 — чувствительность зафиксирована в файле 03. Цель Б (+180 млн ₽) недостижима без когорт Q3–Q4: план есть только на Q2, прогноз является нижней границей."
+elements:
+  - elementId: tag-bg
+    elementType: shape
+    bounds: [21, 21, 160, 24]
+    shapeName: roundRect
+    adjustments: [50000]
+    fill:
+      type: solid
+      color: "$primary"
+  - elementId: tag-text
+    elementType: text
+    bounds: [21, 21, 160, 24]
+    content:
+      style: $tag
+      align: [center, middle]
+      text: дз 5 · прогноз arr
+  - elementId: logo
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    src: media/logo.png
+    fit:
+      mode: fill
+  - elementId: title
+    elementType: text
+    bounds: [29, 56, 662, 34]
+    content:
+      style: $title
+      align: [left, top]
+      text: "Мост ARR: известные источники дают 119,1 млн ₽"
+  - elementId: card
+    elementType: shape
+    bounds: [27, 100, 666, 285]
+    shapeName: roundRect
+    adjustments: [5935]
+    fill:
+      type: solid
+      color: "$white"
+  - elementId: bridge-chart
+    elementType: chart
+    bounds: [40, 112, 380, 260]
+    fontFamily: Open Sans
+    title:
+      text: "Закрытый новый ARR по кварталам, млн ₽"
+      fontSize: 9
+    data:
+      cols: [item, value, total]
+      rows:
+        - [Q1 факт, 24.0, true]
+        - [Выход пайплайна Q2, 9.3, false]
+        - [Закрытия Q3, 61.9, false]
+        - [Закрытия Q4, 23.9, false]
+        - [Итого год, 119.1, true]
+    series:
+      - type: waterfall
+        encode: {x: item, y: value, isTotal: total}
+        totalBars: {fill: "$dark"}
+        increaseBars: {fill: "$primary"}
+        dataLabels:
+          show: true
+          content: value
+          numberFormat: "0.0"
+          fontSize: 8.5
+    xAxis:
+      label: {fontSize: 8}
+    yAxis:
+      label: {fontSize: 8}
+      gridLine: {color: "$light"}
+  - elementId: tgt1-bg
+    elementType: shape
+    bounds: [436, 118, 240, 110]
+    shapeName: roundRect
+    adjustments: [6000]
+    fill:
+      type: solid
+      color: "$light"
+  - elementId: tgt1
+    elementType: text
+    bounds: [450, 128, 212, 92]
+    content:
+      fontFamily: Open Sans
+      fontSize: 8.5
+      color: $dark
+      lineHeight: 1.3
+      align: [left, top]
+      text: |
+        <p><span style="font-size: 10.5px; font-family: Arial;"><strong>Цель А: +72 млн ₽</strong></span></p>
+        <p style="margin-top: 6px;"><strong>Выполняется с запасом ~47 млн ₽</strong> — на допущениях: p = 20%, ACV крупных 2,5 млн ₽, коэф. конференции 0,6.</p>
+  - elementId: tgt2-bg
+    elementType: shape
+    bounds: [436, 240, 240, 110]
+    shapeName: roundRect
+    adjustments: [6000]
+    fill:
+      type: solid
+      color: "$light"
+  - elementId: tgt2
+    elementType: text
+    bounds: [450, 250, 212, 92]
+    content:
+      fontFamily: Open Sans
+      fontSize: 8.5
+      color: $dark
+      lineHeight: 1.3
+      align: [left, top]
+      text: |
+        <p><span style="font-size: 10.5px; font-family: Arial;"><strong>Цель Б: +180 млн ₽</strong></span></p>
+        <p style="margin-top: 6px;"><strong>Недостижима без когорт Q3–Q4.</strong> План есть только на Q2 — 119,1 млн ₽ является нижней границей.</p>
+  - elementId: pagenum
+    elementType: text
+    bounds: [655, 386, 45, 12]
+    content:
+      style: $small
+      align: [right, middle]
+      text: "12"

@@ -1,0 +1,141 @@
+pageType: content
+background:
+  type: solid
+  color: "$light"
+notes: "Методика: полный CAC бленд — 911 тыс ₽ (Q1, с учётом выхода пайплайна) → 459 тыс ₽ (Q2). LTV основной — 3,6 млн ₽ (валовая маржа за 3 года, ДЗ 3); экономика крупночековых каналов считается по их ACV (конференция: payback 5,0 мес). LTV/CAC: 4,5 → 8,3 при норме ≥ 3. SQL за H1: 492 = 76% годового плана медиаплана (644) за полгода — темп выше цели «+25% SQL». Контрольный лимит CAC — 900 тыс ₽ (ДЗ 3); факт Q1 на уровне лимита, цель Q2 — вдвое ниже. Улучшение достигается не сокращением бюджета, а перераспределением в каналы с лучшей стоимостью SQL и ростом конверсий (Г1–Г4)."
+elements:
+  - elementId: tag-bg
+    elementType: shape
+    bounds: [21, 21, 160, 24]
+    shapeName: roundRect
+    adjustments: [50000]
+    fill:
+      type: solid
+      color: "$primary"
+  - elementId: tag-text
+    elementType: text
+    bounds: [21, 21, 160, 24]
+    content:
+      style: $tag
+      align: [center, middle]
+      text: дз 5 · экономика
+  - elementId: logo
+    elementType: image
+    bounds: [595, 21.3, 103.8, 18.5]
+    src: media/logo.png
+    fit:
+      mode: fill
+  - elementId: title
+    elementType: text
+    bounds: [29, 56, 662, 34]
+    content:
+      style: $title
+      align: [left, top]
+      text: "Экономика после корректировок: все лимиты соблюдены"
+  - elementId: card
+    elementType: shape
+    bounds: [27, 100, 666, 285]
+    shapeName: roundRect
+    adjustments: [5935]
+    fill:
+      type: solid
+      color: "$white"
+  - elementId: chart-cac
+    elementType: chart
+    bounds: [45, 118, 202, 190]
+    fontFamily: Open Sans
+    legend: false
+    title:
+      text: "Полный CAC, тыс ₽"
+      fontSize: 9
+    data:
+      cols: [period, fact, target]
+      rows:
+        - [Факт Q1, 911, null]
+        - [Цель Q2, null, 459]
+    series:
+      - type: bar
+        encode: {x: period, y: fact}
+        fill: "$gray"
+        dataLabels: {show: true, content: value, fontSize: 8.5}
+      - type: bar
+        encode: {x: period, y: target}
+        fill: "$primary"
+        dataLabels: {show: true, content: value, fontSize: 8.5}
+    xAxis:
+      label: {fontSize: 8.5}
+    yAxis:
+      label: false
+      gridLine: {color: "$light"}
+  - elementId: chart-payback
+    elementType: chart
+    bounds: [259, 118, 202, 190]
+    fontFamily: Open Sans
+    legend: false
+    title:
+      text: "CAC payback, мес (лимит 12)"
+      fontSize: 9
+    data:
+      cols: [period, fact, target]
+      rows:
+        - [Факт Q1, 8.0, null]
+        - [Цель Q2, null, 4.3]
+    series:
+      - type: bar
+        encode: {x: period, y: fact}
+        fill: "$gray"
+        dataLabels: {show: true, content: value, numberFormat: "0.0", fontSize: 8.5}
+      - type: bar
+        encode: {x: period, y: target}
+        fill: "$primary"
+        dataLabels: {show: true, content: value, numberFormat: "0.0", fontSize: 8.5}
+    xAxis:
+      label: {fontSize: 8.5}
+    yAxis:
+      label: false
+      gridLine: {color: "$light"}
+  - elementId: chart-ltv
+    elementType: chart
+    bounds: [473, 118, 202, 190]
+    fontFamily: Open Sans
+    legend: false
+    title:
+      text: "LTV / CAC (норма ≥ 3)"
+      fontSize: 9
+    data:
+      cols: [period, fact, target]
+      rows:
+        - [Факт Q1, 4.5, null]
+        - [Цель Q2, null, 8.3]
+    series:
+      - type: bar
+        encode: {x: period, y: fact}
+        fill: "$gray"
+        dataLabels: {show: true, content: value, numberFormat: "0.0", fontSize: 8.5}
+      - type: bar
+        encode: {x: period, y: target}
+        fill: "$primary"
+        dataLabels: {show: true, content: value, numberFormat: "0.0", fontSize: 8.5}
+    xAxis:
+      label: {fontSize: 8.5}
+    yAxis:
+      label: false
+      gridLine: {color: "$light"}
+  - elementId: eco-note
+    elementType: text
+    bounds: [45, 322, 630, 46]
+    content:
+      fontFamily: Open Sans
+      fontSize: 8.5
+      color: $dark
+      lineHeight: 1.3
+      align: [left, top]
+      text: |
+        <p><strong>За счёт чего:</strong> не сокращение бюджета, а перераспределение в лучшую стоимость SQL (контент) + рост конверсий (Г1–Г4). SQL за H1: <strong>492 = 76% годового плана</strong> (644) — темп выше цели «+25% SQL».</p>
+  - elementId: pagenum
+    elementType: text
+    bounds: [655, 386, 45, 12]
+    content:
+      style: $small
+      align: [right, middle]
+      text: "13"
